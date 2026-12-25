@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-telegram-drops-checker",
+  "title": "Telegram Airdrop Safety Checker",
+  "description": "Inspect Telegram airdrop links and identify common scam indicators.",
+  "version": "1.0.0",
+  "websiteUrl": "https://t.me/getkickdrop_bot",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-telegram-drops-checker",
+    "source": "github",
+    "id": "1511237055"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-telegram-drops-checker",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
